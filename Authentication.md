@@ -94,7 +94,8 @@ public AccountsController(IConfiguration configuration)
 # Step 7
 Now once you add the above code then you need to pass the claims in the GenerateAccessToken method to get the access token.
 
-// Registered the claims
+### Registered the claims
+
 ```
  var claims = new[]
  {
