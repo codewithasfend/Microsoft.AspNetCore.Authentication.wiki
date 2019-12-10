@@ -122,3 +122,5 @@ To display the token in the json format just use.
      expiration_Time = token.ValidTo,
   });
 ```
+And this code will return the following json data.
+![JWT Access Token](https://user-images.githubusercontent.com/56428592/70558267-63bbe200-1ba6-11ea-887b-814785107d9c.PNG)
