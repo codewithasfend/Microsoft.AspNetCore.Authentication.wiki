@@ -41,3 +41,35 @@ Once you import all the namespaces then just go the Configure method that presen
 Then inside the Configure method just add the following line of code before app.UseAuthorization();
 
 ```app.UseAuthentication();```
+
+# Step 5
+Your Asp.Net Core Project also has an appsettings.json file. You just need to open this appsettings.json file and then add the following code.
+
+```
+"Tokens": {
+    "Key": "ASPNETCORESECRETKEYFORAUTHENTICATIONANDAUTHORIZATION",
+    "Issuer": "localhost.com",
+    "AccessExpireSeconds": "86400"
+  },
+```
+IMPORTANT: The "Key" property is used by the api to sign and verify JWT tokens for authentication, update it with your own random string to ensure nobody else can generate a JWT to gain unauthorised access to your application.
+
+Now once you add the above code inside the appsettings.json file then your appsettings.json file will look like this...
+
+```
+{
+  "Tokens": {
+    "Key": "ASPNETCORESECRETKEYFORAUTHENTICATIONANDAUTHORIZATION",
+    "Issuer": "localhost.com",
+    "AccessExpireSeconds": "86400"
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft": "Warning",
+      "Microsoft.Hosting.Lifetime": "Information"
+    }
+  },
+  "AllowedHosts": "*"
+}
+```
