@@ -52,7 +52,8 @@ Your Asp.Net Core Project also has an appsettings.json file. You just need to op
     "AccessExpireSeconds": "86400"
   },
 ```
-IMPORTANT: The "Key" property is used by the api to sign and verify JWT tokens for authentication, update it with your own random string to ensure nobody else can generate a JWT to gain unauthorised access to your application.
+IMPORTANT: The "**Key**" property is used by the api to sign and verify JWT tokens for authentication, update it with your own random string to ensure nobody else can generate a JWT to gain unauthorised access to your application.
+The "**AccessExpireSeconds**" property is set to be 86400 seconds which is equivalent to 24 hours or 1 day. If you want to increase or decrease the JWT token expiration time then you can add the time according to your choice.
 
 Now once you add the above code inside the appsettings.json file then your appsettings.json file will look like this...
 
