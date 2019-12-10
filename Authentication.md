@@ -74,3 +74,50 @@ Now once you add the above code inside the appsettings.json file then your appse
   "AllowedHosts": "*"
 }
 ```
+# Step 6
+Once you have setup every thing then it's just a piece of cake to generate the access token. All you need to do is just open your Controller class where you want to add the GetToken method.
+Let's say we have Accounts Controller so we'll open the AccountsController and then add these private fields.
+
+* private IConfiguration _configuration;
+* private readonly AuthService _auth;
+
+Then you need to change the constructor of your controller class just like this...
+ 
+```
+public AccountsController(IConfiguration configuration)
+{
+  _configuration = configuration;
+  _auth = new AuthService(_configuration);
+}
+```
+
+# Step 7
+Now once you add the above code then you need to pass the claims in the GenerateAccessToken method to get the access token.
+
+// Registered the claims
+```
+ var claims = new[]
+ {
+   new Claim(JwtRegisteredClaimNames.Email, "abc@email.com"),
+   new Claim(ClaimTypes.Email, "abc@email.com"),
+ };
+```
+
+Then pass the claims in the GenerateAccessToken method to get the access token.
+
+`var token =  _auth.GenerateAccessToken(claims);`
+
+This one line of code will take the user claims like email and will generate the access token.
+You can register the claims according to your choice.
+
+To display the token in the json format just use.
+```
+ return new ObjectResult(new
+  {
+     access_token = token.AccessToken,
+     expires_in = token.ExpiresIn,
+     token_type = token.TokenType,
+     creation_Time = token.ValidFrom,
+     expiration_Time = token.ValidTo,
+  });
+```
