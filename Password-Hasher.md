@@ -11,7 +11,7 @@ Let's say you've be asked to provide the password and you add your password some
 `string hashedPassword = SecurePasswordHasherHelper.Hash(Apple123!)`
 
 **Apple123!** equivalent Hash string is 
-**$MYHASH$V10000$PMCjQg77vX6piW11bo8XKwM2dKjwMk8qOWVj25sMEonKoN2e**
+**$DNEFSA$V10000$PMCjQg77vX6piW11bo8XKwM2dKjwMk8qOWVj25sMEonKoN2e**
 
 **Remember !** Every time you hash Apple123! you'll get a different Hash string.
 
