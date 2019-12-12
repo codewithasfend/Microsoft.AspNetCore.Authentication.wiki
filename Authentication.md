@@ -124,4 +124,4 @@ To display the token in the json format just use.
 ```
 And this code will return the following json data.
 
-![JWT Access Token](https://user-images.githubusercontent.com/56428592/70558267-63bbe200-1ba6-11ea-887b-814785107d9c.PNG)
+![JWT Access Token](https://user-images.githubusercontent.com/56428592/70701643-8527e580-1cee-11ea-8276-269e4848193d.png)
