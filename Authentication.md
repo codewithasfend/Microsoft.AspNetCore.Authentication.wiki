@@ -3,7 +3,7 @@ Simple Asp.Net Core Library to add support for Authentication via Identity and J
 # Step 1
 Add the following NuGet package inside your Asp.Net Core project.
 
-* Authentication.Plugin
+* [Authentication.Plugin](https://www.nuget.org/packages/AspNetCore.Authentication.Plugin/)
 
 # Step 2
 Inside your Asp.Net Core project just open the Startup.cs file and inside the Startup.cs file you'll see the ConfigureServices method. You need to add the following lines of code inside the ConfigureServices method.
